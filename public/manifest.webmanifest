@@ -1,0 +1,64 @@
+{
+  "id": "./",
+  "name": "CET-6 词境 · 六级单词与短语智能复习",
+  "short_name": "CET-6 词境",
+  "description": "纯前端大学英语六级核心词汇、熟词僻义、高频短语与写作表达 FSRS 复习工具",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#f6f3ec",
+  "theme_color": "#14532d",
+  "orientation": "portrait",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "开始今日复习",
+      "short_name": "今日复习",
+      "description": "直接进入 FSRS 沉浸闪卡复习",
+      "url": "./?action=study&scope=all",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "高频短语专项",
+      "short_name": "短语专项",
+      "description": "刷六级高频动词短语与介词搭配",
+      "url": "./?action=study&scope=phrase",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "熟词僻义避坑",
+      "short_name": "熟词僻义",
+      "description": "专项攻克六级真题熟词僻义陷阱",
+      "url": "./?action=study&scope=polysemy",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
